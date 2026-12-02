@@ -29,7 +29,7 @@
 
 <section id="uz">
 <h1>SubsTrack — Maxfiylik siyosati</h1>
-<p class="date">Oxirgi yangilanish: 2026-yil 1-dekabr</p>
+<p class="date">Oxirgi yangilanish: 2026-yil 2-dekabr</p>
 <p>SubsTrack (paket: <code>uz.airsoft.substrack</code>) — obunalar va muntazam to'lovlarni kuzatish ilovasi.
 Ishlab chiquvchi: Islom Yuldashev (AirSoft). Ilovada ro'yxatdan o'tish ham, akkaunt ham yo'q. Biz sizning
 obunalaringiz, summalaringiz yoki profilingizni ko'rmaymiz: ular serverimizga yuborilmaydi, chunki bizda
@@ -68,9 +68,10 @@ Firebase qurilmaga identifikator (push token) beradi. Biz bu tokenni o'z serveri
 <li><b>Firebase Crashlytics (Google):</b> ilova qulasa, nosozlik hisoboti yuboriladi. Unda stack trace,
 qurilma modeli, OS va ilova versiyasi hamda o'rnatish identifikatori bo'ladi. Hisobotlarga obunalaringiz,
 summalaringiz yoki ismingiz kiritilmaydi. Hisobot yuborishni Sozlamalarda o'chirib qo'yish mumkin.</li>
-<li><b>Firebase Analytics (Google):</b> anonim foydalanish statistikasi. Faqat to'rtta hodisa yuboriladi:
+<li><b>Firebase Analytics (Google):</b> anonim foydalanish statistikasi. Faqat beshta hodisa yuboriladi:
 dastlabki sozlash tugadi, obuna qo'shildi (va jami nechta obuna borligi), bildirishnoma ruxsatiga javob
-(berildi/berilmadi) va Premium oynasi ochildi (qaysi tugmadan). Obunaning nomi, summasi, valyutasi, izohlari
+(berildi/berilmadi), Premium oynasi ochildi (qaysi tugmadan) va Google Play baholash oynasi so'raldi
+(qaysi holatda: uchinchi obunadan keyin yoki eslatmadan keyin). Obunaning nomi, summasi, valyutasi, izohlari
 va ismingiz hech qachon yuborilmaydi. Firebase bilan birga qurilma modeli, OS va ilova versiyasi, taxminiy
 mamlakat, ilova o'rnatish identifikatori va Android reklama identifikatori ham yuboriladi.
 Statistikani Sozlamalar → "Foydalanish statistikasini yuborish" orqali o'chirib qo'yish mumkin.</li>
@@ -109,7 +110,7 @@ Google tomonidan 90 kungacha, Analytics hodisalari Google Analytics'da belgilang
 
 <section id="ru">
 <h1>SubsTrack — Политика конфиденциальности</h1>
-<p class="date">Последнее обновление: 1 декабря 2026 г.</p>
+<p class="date">Последнее обновление: 2 декабря 2026 г.</p>
 <p>SubsTrack (пакет: <code>uz.airsoft.substrack</code>) — приложение для учёта подписок и регулярных платежей.
 Разработчик: Ислом Юлдашев (AirSoft). Регистрации и аккаунтов нет. Мы не видим ваши подписки, суммы и профиль:
 они не отправляются на наш сервер, потому что такого сервера у нас нет. Ниже перечислено всё, что обрабатывает
@@ -147,9 +148,10 @@ Google tomonidan 90 kungacha, Analytics hodisalari Google Analytics'da belgilang
 <li><b>Firebase Crashlytics (Google):</b> при сбое отправляется отчёт. В нём есть stack trace, модель
 устройства, версии ОС и приложения и идентификатор установки. Ваши подписки, суммы и имя в отчёт не попадают.
 Отправку отчётов можно отключить в Настройках.</li>
-<li><b>Firebase Analytics (Google):</b> анонимная статистика использования. Отправляются только четыре события:
+<li><b>Firebase Analytics (Google):</b> анонимная статистика использования. Отправляются только пять событий:
 первичная настройка завершена, подписка добавлена (и сколько всего подписок), ответ на запрос уведомлений
-(разрешено/нет) и открыт экран Premium (с какой кнопки). Название, сумма, валюта и заметки подписки, а также
+(разрешено/нет), открыт экран Premium (с какой кнопки) и запрошено окно оценки Google Play
+(в какой момент: после третьей подписки или после напоминания). Название, сумма, валюта и заметки подписки, а также
 ваше имя никогда не отправляются. Вместе с ними Firebase передаёт модель устройства, версии ОС и приложения,
 примерную страну, идентификатор установки и рекламный идентификатор Android. Статистику можно отключить:
 Настройки → «Отправлять статистику использования».</li>
@@ -187,7 +189,7 @@ Analytics — в течение срока, заданного в Google Analyti
 
 <section id="en">
 <h1>SubsTrack — Privacy Policy</h1>
-<p class="date">Last updated: December 1, 2026</p>
+<p class="date">Last updated: December 2, 2026</p>
 <p>SubsTrack (package: <code>uz.airsoft.substrack</code>) is an app for tracking subscriptions and recurring
 payments. Developer: Islom Yuldashev (AirSoft). There is no sign-up and no account. We cannot see your
 subscriptions, amounts or profile: they are never sent to our server, because we don't have one. Below is
@@ -225,9 +227,10 @@ the device an identifier (push token). We don't send this token to any server of
 <li><b>Firebase Crashlytics (Google):</b> if the app crashes, a crash report is sent. It contains the stack
 trace, device model, OS and app version and an installation identifier. Your subscriptions, amounts and name
 are never included. You can turn crash reports off in Settings.</li>
-<li><b>Firebase Analytics (Google):</b> anonymous usage statistics. Only four events are sent: first-run setup
+<li><b>Firebase Analytics (Google):</b> anonymous usage statistics. Only five events are sent: first-run setup
 finished, a subscription was added (with how many you now have), your answer to the notification permission
-(allowed or not) and the Premium screen was opened (from which button). A subscription's name, price, currency
+(allowed or not), the Premium screen was opened (from which button) and Google Play's rating window was
+requested (at which moment: after the third subscription or after a reminder). A subscription's name, price, currency
 and notes, and your name, are never sent. Along with them Firebase sends the device model, OS and app version,
 approximate country, an app-instance identifier and the Android advertising ID. You can turn this off in
 Settings → "Share usage statistics".</li>
